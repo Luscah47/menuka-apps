@@ -1,9 +1,9 @@
 {
-  "versionCode": 27,
-  "versionName": "1.0.26",
-  "url": "https://github.com/Luscah47/menuka-apps/releases/download/painel-v1.0.26/menuka-painel-1.0.26-27.apk",
-  "sha256": "f4a19fa64389f9925519131dd6882bc5711e1d1c901e153ff9c8fcc73f3d2c0a",
-  "size": 5815655,
-  "notes": "Pedidos e mensagens chegam mais rápido e sem perder nenhum no pico; aviso de pedido uma vez só; aviso de mudança de status volta a funcionar",
-  "publishedAt": "2026-11-28T17:39:15.254Z"
+  "versionCode": 28,
+  "versionName": "1.0.27",
+  "url": "https://github.com/Luscah47/menuka-apps/releases/download/painel-v1.0.27/menuka-painel-1.0.27-28.apk",
+  "sha256": "6389ddee989ba7b8ae776580ca7c01aa65c8415e8a9375dd8a02135e27ed5954",
+  "size": 5816983,
+  "notes": "Quadro de pedidos novo (colunas coloridas, Aceitar/Recusar grandes), status da loja no topo e cardapio mais enxuto no celular",
+  "publishedAt": "2026-11-29T01:12:42.375Z"
 }
